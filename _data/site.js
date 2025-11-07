@@ -1,20 +1,21 @@
 module.exports = {
   meta: {
-    title: "My Purple Blog",
-    description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
-    lang: "en",
-    siteUrl: "https://example.com/",
+    title: "Vidal Press",
+    description: "Blog pessoal de Dáviny Leticia Vidal sobre Desenvolvimento de Software, Engenharia de Dados e Tecnologia.",
+    lang: "pt-br",
+    siteUrl: "https://vidal.press/",
   },
   feed: { // used in feed.xml.njk
-    subtitle: "Lorem ipsum dolor sit amet consecuteor",
+    subtitle: "Vidal Press",
+    copyright: "Copyright © 2023 - 2025 Dáviny Leticia Vidal",
     filename: "atom.xml",
     path: "/atom.xml",
-    id: "https://example.com/",
-    authorName: "John Doe",
-    authorEmail: "johndoe@example.com"
+    id: "https://vidal.press/",
+    authorName: "Dáviny Leticia Vidal",
+    authorEmail: "hello@vidal.press"
   },
   hero: { // used in hero section of main page ie. index.html.njk
-    title: "Welcome to my purple blog",
-    description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores accusantium deserunt odio esse."
+    title: "Dáviny Letícia Vidal",
+    description: "Desenvolvedora Orientada a Dados | Engenharia de Dados | Tech Educator"
   }
 }

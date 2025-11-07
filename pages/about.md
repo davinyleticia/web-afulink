@@ -1,32 +1,112 @@
 ---
-title: About Me
-description: All about me in this page
-layout: layouts/post.njk
+title: Dáviny Letícia Vidal
+description: Sobre
+layout: layouts/page.njk
 hideTagsList: true
+permalink:  about
 eleventyNavigation:
-  key: About
+  key: Sobre
   weight: 2
 ---
 
+<div style="display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 1rem 0;" >
 
-consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Id nibh tortor id aliquet lectus. Sit amet consectetur adipiscing elit duis. A diam maecenas sed enim ut. Dolor sit amet consectetur adipiscing elit pellentesque habitant. Gravida neque convallis a cras semper auctor. Quisque sagittis purus sit amet volutpat consequat mauris nunc congue. Dolor sed viverra ipsum nunc aliquet bibendum. Netus et malesuada fames ac turpis egestas sed tempus. Nunc sed augue lacus viverra. Potenti nullam ac tortor vitae. Nunc mi ipsum faucibus vitae aliquet nec ullamcorper. 
 
-## Erat pellentesque adipiscing commodo elit at imperdiet.
+ <img src="/static/img/avatar-1.png" style="border-radius: 10%; background: no-repeat; background-size: cover; width: 30vh; border: 10px #f1f1ff solid; margin: 1rem 0;" />
 
-Ultrices in iaculis nunc sed augue lacus viverra vitae. Porttitor leo a diam sollicitudin. Nunc congue nisi vitae suscipit. Odio morbi quis commodo odio aenean sed adipiscing diam donec. 
+ hello@vidal.press
 
-### Urna neque viverra justo nec ultrices. 
+**Desenvolvedora Orientada a Dados**, **Engenharia de Dados**, **Análise de dados** e **Educação tech**.
 
-Vitae aliquet nec ullamcorper sit amet risus. Neque viverra justo nec ultrices dui sapien eget mi. At consectetur lorem donec massa sapien faucibus et molestie. Mauris cursus mattis molestie a. Risus nec feugiat in fermentum posuere urna nec. Egestas sed sed risus pretium. 
+[{ Meu Setup }](./meu-setup) [{ CV }](/static/storege/Daviny_Letícia_Vidal_CV.pdf)
 
-#### quam vulputate dignissim suspendisse in.
+</div>
 
-Nulla aliquet porttitor lacus luctus accumsan tortor. Malesuada pellentesque elit eget gravida cum sociis natoque. Amet luctus venenatis lectus magna fringilla. Accumsan tortor posuere ac ut consequat semper. Varius duis at consectetur lorem. Condimentum id venenatis a condimentum. Vulputate ut pharetra sit amet. Dolor sit amet consectetur adipiscing. Odio eu feugiat pretium nibh ipsum consequat nisl. Amet cursus sit amet dictum sit amet justo donec. Nibh sed pulvinar proin gravida hendrerit. Eget egestas purus viverra accumsan in nisl nisi. Arcu risus quis varius quam quisque id diam vel. Ut tortor pretium.
 
-##### viverra suspendisse potenti nullam ac tortor.
+--- 
 
-Facilisis gravida neque convallis a cras semper auctor. Turpis massa tincidunt dui ut ornare lectus. Massa eget egestas purus viverra accumsan in nisl nisi scelerisque. Feugiat vivamus at augue eget arcu dictum. Posuere urna nec tincidunt praesent. Ipsum consequat nisl vel pretium lectus quam id leo in. Nulla malesuada pellentesque elit eget gravida cum. Vitae purus faucibus ornare suspendisse sed nisi lacus sed viverra. Mattis aliquam faucibus purus in massa. Nisi quis eleifend quam adipiscing vitae proin sagittis nisl. Odio ut sem nulla pharetra diam sit amet nisl. Penatibus et magnis dis parturient montes nascetur ridiculus mus. Odio eu feugiat pretium nibh ipsum consequat nisl vel. Risus nullam eget felis eget nunc lobortis mattis. Lectus magna fringilla urna porttitor rhoncus dolor. Lorem ipsum dolor sit amet 
+#### Nascimento e Formação  
+Sou Dáviny Letícia Vidal, nascida no Brasil, formada em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Braz Cubas. Atualmente, estou me especializando em Desenvolvimento de Aplicações Web. Minha paixão por tecnologia começou cedo: aos 9 anos, ganhei meu primeiro computador, e, com apenas 10 anos, desenvolvi meu primeiro website. Esse marco foi o início da minha jornada na programação, web design e inovação.  
 
-###### consectetur adipiscing elit duis.
+Desde jovem, percebi a importância de compartilhar conhecimento. Tornei-me pioneira na criação de conteúdo voltado para desenvolvedores iniciantes, publicando dicas, tutoriais e materiais educativos sobre tecnologia e programação.  
 
-Molestie a iaculis at erat pellentesque adipiscing commodo. Ullamcorper velit sed ullamcorper morbi. Adipiscing diam donec adipiscing tristique risus nec feugiat in fermentum. Integer vitae justo eget magna fermentum iaculis. Odio tempor orci dapibus ultrices in iaculis nunc. Purus sit amet luctus venenatis lectus magna fringilla urna. Iaculis nunc sed augue lacus viverra vitae congue eu. Id velit ut tortor pretium viverra suspendisse. Tellus elementum sagittis vitae et leo. Nulla malesuada pellentesque elit eget gravida cum sociis. Eget aliquet nibh praesent tristique magna sit amet. Purus sit amet volutpat consequat mauris nunc congue nisi. Sit amet aliquam id diam maecenas ultricies. Nisl nunc mi ipsum faucibus vitae aliquet nec ullamcorper. Quis ipsum suspendisse ultrices gravida dictum fusce. Ut consequat semper viverra nam libero justo laoreet. Iaculis at erat pellentesque adipiscing commodo. Risus nec feugiat in fermentum posuere urna nec tincidunt praesent.
+---
+
+#### Carreira e Experiência  
+
+Ao longo da minha carreira, me tornei uma profissional versátil, com experiência em desenvolvimento web, consultoria tecnológica e educação. Além disso, sou ativista dedicada ao software livre e à cultura open source.  
+
+##### Desenvolvimento Web  
+Trabalho tanto no front-end quanto no back-end, utilizando tecnologias como React.js, Node.js, Next.js, Django, HTML, CSS, JavaScript, TypeScript, Java e Spring Boot. Desenvolvo soluções escaláveis, acessíveis e adaptadas às necessidades de meus clientes.  
+
+##### Consultoria em Tecnologia e Educação  
+Como consultora, ajudo empresas e profissionais a implementarem soluções tecnológicas personalizadas. Meu foco está na automação de processos e na capacitação de equipes para o uso de ferramentas modernas.  
+
+##### Palestras e Participações  
+Tive o privilégio de palestrar em eventos renomados como:  
+
+- **Campus Party**  
+- **Codivas**  
+- **Afulink**  
+- **Reprograma**  
+- **PyLadies**  
+- **Encibrac**  
+
+Nessas ocasiões, compartilho conhecimentos sobre desenvolvimento web, Python, software livre, inclusão e educação tecnológica.  
+
+##### Ativismo e Open Source  
+Sou usuária de Linux desde 2007 e defendo com entusiasmo o uso de software livre. Organizo workshops e eventos para promover tecnologias open source, inspirando empresas, escolas e comunidades a adotarem essas soluções.  
+
+---
+
+#### Contribuições Literárias e Tecnológicas  
+
+- Autora de *Aprendendo Python* 
+
+Escrevi o livro *Aprendendo Python*, um guia prático e acessível que cobre desde os fundamentos da linguagem até aplicações avançadas. Ele é uma referência para desenvolvedores iniciantes e intermediários. 
+
+[Aprendendo Python](https://aprendendo-python.vidal.press/)
+
+- Criadora do SnappyPack
+
+Desenvolvi o **[SnappyPack](https://snappypack.vidal.press/)**, uma ferramenta que automatiza a instalação de pacotes para diversas áreas, como desenvolvimento, design e análise de dados. Disponível em [SnappyPack](https://snappypack.vidal.press/), essa ferramenta é amplamente utilizada para otimizar fluxos de trabalho.  
+
+---
+
+#### Educação e Formação de Talentos  
+Minha paixão pela educação me levou a ministrar cursos e treinamentos em programação, criando materiais acessíveis e inclusivos. Além disso, incentivo o uso de ferramentas open source no ensino, promovendo uma cultura de aprendizado contínuo.  
+
+---
+
+#### Habilidades Técnicas  
+
+- **Programação:** Simbólica, Orientada a Objetos, Funcional, Orientada a Eventos.  
+- **Desenvolvimento Web:** React.js, Node.js, Next.js, Django, HTML, CSS, JavaScript, TypeScript, APIs REST, Java, Spring Boot.  
+- **Automação e Scripts:** PowerShell, CMD, Python, Bash.  
+- **Suporte Técnico:** Active Directory, Office 365, configuração de impressoras, Microsoft Teams.  
+- **Ferramentas:** Jira, Trello, Confluence, AWS, Docker, Git, Redis.  
+- **Metodologias Ágeis:** Scrum, Kanban.  
+- **Bancos de Dados:** MySQL, PostgreSQL, Metabase.  
+- **Análise de Dados:** Python (Pandas, Matplotlib), Power BI, Excel.  
+
+---
+
+#### Áreas de Atuação  
+
+- Desenvolvimento de sistemas personalizados.  
+- Consultoria em automação e inovação tecnológica.  
+- Educação em programação e open source.  
+- Promoção de software livre e inclusão tecnológica.  
+
+
+Sigo unindo minha paixão por tecnologia ao compromisso com a inclusão e a educação, sempre buscando inspirar e capacitar novos talentos.  
+
+
+<div>
+  <img src="/static/img/banner.gif" style="width:97%; height:100%;"/>
+</div>
+
+
+
+> ⁠"A questão não é saber os códigos ou linhas de comando, é saber o que fazer com eles." Sérgio Arena
+

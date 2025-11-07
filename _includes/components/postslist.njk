@@ -1,13 +1,14 @@
 <div class="card-grid">
   {% for post in posts %}
     <div class="card">
-      <h3 class="card__title">
+      <h3 class="card__title" style=" text-align: center;">
         <a href="{{ post.url | url }}">{{ post.data.title }}</a>
       </h3>
-      <p class="card__date">{{ post.date | readableDate }}</p>
+      <hr style=" background: #92c825ff">
+  
       <p class="card__description">{{ post.data.description }}</p>
-      <p class="card__subtitle">Tags:</p>
-      <div class="card__tags">
+      <hr style=" background: #92c825ff">
+          <p class="card__date">{{ post.date | readableDate }}</p><div class="card__tags">
         {% for tag in post.data.tags %}
           {% if tag != 'post' %}
             <a href="{{ '/tags/' | url }}{{ tag | slug }}">{{ tag }}</a>

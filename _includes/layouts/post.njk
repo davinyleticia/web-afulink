@@ -2,20 +2,44 @@
 layout: layouts/base.njk
 ---
 
-<div class="container-sm">
-  <h1>{{ title }}</h1>
-  {{ content | safe }}
-
-  <br><hr>
+<div class="container">
+  <h1 style=" text-align: center;">{{ title }}</h1>
   {% if not hideTagsList %}
     <b>Tags: </b>
     {% for tag in tags %}
       {% if tag != 'post' %}
         <a href="{{ '/tags/' | url }}{{ tag | slug }}">{{ tag }}</a>
-        {%- if not loop.last %}, {% endif %}
+        {%- if not loop.last %}  | {% endif %}
       {% endif %}
     {% endfor %}
   {% endif %}
-  <br><br>
+  <hr style=" background: #aabe13ff">
+  {{ content | safe }}
+
+<hr style=" background: #92c825ff">
+
+<hr>
+<div id="disqus_thread"></div>
+<script>
+    /**
+    *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
+    *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
+    /*
+    var disqus_config = function () {
+        this.page.url = '{{ page.url | url }}';  // Substitua por sua variável de URL canônica
+        this.page.identifier = '{{ page.fileSlug }}'; // Substitua por uma variável única da página
+    };
+    */
+    (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://vidal-press.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+  
+  <br><center>
   <a href="{{ '/' | url }}">&larr; Back home</a>
+  </center>
 </div>

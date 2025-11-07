@@ -1,0 +1,52 @@
+---
+title: Guia de Estudo em Ciência de Dados
+layout: layouts/post.njk
+hideTagsList: true
+permalink:  guia-dados
+description: Guia Para o seu estudo em dados
+tags:
+  - markdown
+  - text
+---
+
+
+<div style="max-width: 900px; margin: 0 auto; padding: 40px 20px; font-family: Arial, sans-serif; color: #333;">
+<h1  style="font-size:29px;" >{{title}}</h1>
+  <section style="margin-bottom: 40px;">
+    <h2 style="font-size: 24px; color: #1d4ed8; margin-bottom: 10px;">🧭 Visão Geral</h2>
+    <p>
+      Este guia segue o caminho proposto no 
+      <a href="https://techguide.sh/pt-BR/path/data-science/" style="color: #2563eb; text-decoration: underline;" target="_blank">
+        TechGuide.sh
+      </a> e é ideal para quem deseja se tornar Cientista de Dados.
+    </p>
+  </section>
+
+  
+
+  {% for etapa in guia %}
+  <section style="margin-bottom: 30px; padding: 20px; background-color: #f1dafb; border-radius: 12px; border: 1px solid #ffeb; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
+    <h2 style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">
+      {{ etapa.emoji }} {{ etapa.titulo }}
+    </h2>
+    <ul style="padding-left: 20px; margin: 0;">
+      {% for item in etapa.conteudo %}
+      <li style="margin-bottom: 6px;">{{ item }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+
+  <section style="margin-top: 50px; padding: 20px; background-color: #eff6ff; border-radius: 12px; border: 1px solid #bfdbfe;">
+    <h2 style="font-size: 22px; color: #1e3a8a; margin-bottom: 15px;">📚 Recursos Recomendados</h2>
+    <ul style="padding-left: 20px; color: #1e40af;">
+      <li><strong>📘 Python para Análise de Dados</strong> – Wes McKinney</li>
+      <li><strong>📘 Hands-On Machine Learning</strong> – Aurélien Géron</li>
+      <li>🎓 Comunidades:
+        <a href="https://www.kaggle.com" style="color: #1d4ed8; text-decoration: underline;" target="_blank">Kaggle</a>,
+        <a href="https://datahackers.com.br" style="color: #1d4ed8; text-decoration: underline;" target="_blank">Data Hackers</a>,
+        <a href="https://www.programaria.org/" style="color: #1d4ed8; text-decoration: underline;" target="_blank">Programaria</a>
+      </li>
+    </ul>
+  </section>
+</div>

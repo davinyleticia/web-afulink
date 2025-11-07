@@ -19,12 +19,15 @@ permalink: /tags/{{ tag | slug }}/
 {% block content %}
 
 <div class="container">
-  <h1>Tagged “{{ tag }}”</h1>
+  <h1>Tags: “{{ tag }}”</h1>
+
+  <p><a href="{{ '/tags/' | url }}">Lista de todas as Tags</a></p>
+
+  <hr style=" background: #c83325ff; margin: 3rem 0">
 
   {% set posts = collections[tag] %}
   {% include 'components/postslist.njk' %}
 
-  <p>See <a href="{{ '/tags/' | url }}">all tags</a>.</p>
 </div>
 
 {% endblock %}
